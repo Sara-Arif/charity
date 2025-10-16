@@ -1,0 +1,45 @@
+name: my_app
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  dio: ^5.0.0
+  image_picker: ^1.0.4
+  cached_network_image: ^3.3.0
+  shared_preferences: ^2.2.2
+  path: ^1.9.0
+  intl: ^0.20.0
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_native_splash: ^2.3.0
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+
+flutter_native_splash:
+  color: "#ffffff"        # Background color
+  image: assets/logo.png   # Your app logo (or name image)
+  android: true
+  ios: true
+
+
+  # Add assets here if needed
+  # assets:
+  #   - assets/images/
+  
+  # Add fonts here if needed
+  # fonts:
+  #   - family: Schyler
+  #     fonts:
+  #       - asset: fonts/Schyler-Regular.ttf

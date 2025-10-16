@@ -1,0 +1,17 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "my_app (Flutter EDA50)",
+      "request": "launch",
+      "type": "dart",
+      "program": "lib/main.dart"
+    },
+    {
+      "name": "Icon Test",
+      "request": "launch",
+      "type": "dart",
+      "program": "lib/icon_test.dart"
+    }
+  ]
+}
